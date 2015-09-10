@@ -1,8 +1,8 @@
-###Introduction to VLSI - CMPE 315
+#Introduction to VLSI - CMPE 315
 This course will teach students how to design integrated circuits in Cadence.
 
-###Assignments
+##Assignments
 These mainly contain labs.
 
-##Labs
+###Labs
 [Lab1](https://github.com/SheungLu/Introduction-to-VLSI/blob/master/assign1_vhdl.pdf)
